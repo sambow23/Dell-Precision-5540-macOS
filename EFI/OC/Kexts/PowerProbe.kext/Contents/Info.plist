@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>English</string>
+	<key>CFBundleExecutable</key><string>PowerProbe</string>
+	<key>CFBundleIdentifier</key><string>local.cr.PowerProbe</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>PowerProbe</string>
+	<key>CFBundlePackageType</key><string>KEXT</string>
+	<key>CFBundleShortVersionString</key><string>0.10.0</string>
+	<key>CFBundleVersion</key><string>0.10.0</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>PowerProbe</key>
+		<dict>
+			<key>CFBundleIdentifier</key><string>local.cr.PowerProbe</string>
+			<key>IOClass</key><string>PowerProbe</string>
+			<key>IOMatchCategory</key><string>PowerProbe</string>
+			<key>IOProviderClass</key><string>IOResources</string>
+			<key>IOResourceMatch</key><string>IOKit</string>
+			<key>AutoPEGOff</key><false/>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IOACPIFamily</key><string>1.4</string>
+		<key>com.apple.iokit.IOPCIFamily</key><string>2.9</string>
+		<key>com.apple.kpi.iokit</key><string>20.0.0</string>
+		<key>com.apple.kpi.libkern</key><string>20.0.0</string>
+		<key>com.apple.kpi.mach</key><string>20.0.0</string>
+	</dict>
+</dict>
+</plist>
