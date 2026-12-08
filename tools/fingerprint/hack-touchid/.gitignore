@@ -1,0 +1,26 @@
+# Compiled binaries
+vfs_client
+vfs5011_daemon
+hack-touchid
+goodix_daemon
+pam_goodix.so
+.ht_sensor_tool
+ax_probe
+
+# macOS Finder Files
+.DS_Store
+**/.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Object files
+*.o
+*.out
+
+# Enrolled fingerprint data / secrets (should never be committed)
+fingers/
+*.keychain
+*.pem

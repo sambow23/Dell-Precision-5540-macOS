@@ -24,7 +24,7 @@
 - CPU power management
 - GPU acceleration and video codecs
 - SSD
-- Wi-Fi (itlwm)
+- Wi-Fi
 - Bluetooth
 - All USB ports
 - USB-C Video
@@ -36,14 +36,12 @@
 - Battery percentage
 - Sleep
 - HDMI Out
-- [Thunderbolt](https://github.com/sambow23/Dell-Precision-5540-macOS/discussions/5)
-  - eGPUs ✅ | No hotplug, needs a different [SSDT](https://github.com/sambow23/Dell-Precision-5540-macOS/blob/ed29189690d0f5e7b026cdae1497c871b5c75907/EFI/OC/ACPI/SSDT-TB3.aml)
-  - Thunderbolt Docks ✅ | Hotplug supported
+- [Thunderbolt](./tools/README.md)
 - Internal Audio (Speakers, Headphones, Microphone)
+- [Fingerprint Reader](./tools/README.md)
 
 #### Untested
 - iCloud Services
 
 #### Not working
-- Fingerprint Sensor (no support)
-- dGPU (disabled)
+- dGPU (Can work with Null-moth drivers, but this laptop lacks MUX or any video output for this card, so it's preferrable to just leave it off)
